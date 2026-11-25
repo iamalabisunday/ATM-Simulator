@@ -26,6 +26,8 @@ if str(PROJECT_ROOT) not in sys.path:
 from models import ATM, CurrentAccount, SavingsAccount  # noqa: E402
 
 
+import utils.transport
+import utils.session
 class ATMWebApp:
     """Thread-safe wrapper around the core ATM object for HTTP handlers."""
 
